@@ -1,5 +1,9 @@
 # 🤿 ABYSSAL SALVAGE — Roguelike Deckbuilder
 
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/miuoas47-gif/abyssal-salvage-roguelike-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/miuoas47-gif/abyssal-salvage-roguelike-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-best--roguelike--deckbuilder--game--20261212--1600-blue)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 [![GitHub](https://img.shields.io/badge/GitHub-miuoas47--gif%2Fabyssal--salvage--roguelike--deckbuilder-black)](https://github.com/miuoas47-gif/abyssal-salvage-roguelike-deckbuilder)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
